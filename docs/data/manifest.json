@@ -1,7 +1,12 @@
 {
-  "generated_at_utc": "2026-11-29T07:30:26.210572+00:00",
+  "generated_at_utc": "2026-11-29T14:21:23.303825+00:00",
   "datasets": {
     "ships": [
+      {
+        "path": "data/snapshots/2026-11-29.json",
+        "date": "2026-11-29",
+        "count": 13
+      },
       {
         "path": "data/snapshots/2026-11-28.json",
         "date": "2026-11-28",
@@ -229,6 +234,11 @@
       }
     ],
     "cruises": [
+      {
+        "path": "data/cruise/snapshots/2026-11-29.json",
+        "date": "2026-11-29",
+        "count": 12
+      },
       {
         "path": "data/cruise/snapshots/2026-11-28.json",
         "date": "2026-11-28",
