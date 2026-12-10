@@ -6,5 +6,5 @@
   "paired_marine_mmsi_sum": 139,
   "summed_mmsi_difference_pct": 18.71,
   "note": "Summed per-sample MMSI are not unique vessels across the test period. Both methods use the same sample windows.",
-  "generated_at_utc": "2026-12-07T19:08:05.737881+00:00"
+  "generated_at_utc": "2026-12-10T07:40:05.492002+00:00"
 }
